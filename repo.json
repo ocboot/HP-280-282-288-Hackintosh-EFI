@@ -1,0 +1,45 @@
+{
+  "repo": "HP-280-282-288-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Desktop",
+  "display_name": "HP 280 282 288",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP 280 282 288 (3 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "intel",
+    "hp",
+    "280",
+    "282",
+    "288"
+  ],
+  "models": [
+    {
+      "rel": "台式机/Intel/HP/HP 280 282 288/HP 282 Pro G4 Microtower PC",
+      "slug": "hp-282-pro-g4-microtower-pc-efi",
+      "title_en": "HP 282 Pro G4 Microtower PC",
+      "folder": "HP-282-Pro-G4-Microtower-PC",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/HP 280 282 288/HP 288 Pro G4 MT Business PC",
+      "slug": "hp-288-pro-g4-mt-business-pc-efi",
+      "title_en": "HP 288 Pro G4 MT Business PC",
+      "folder": "HP-288-Pro-G4-MT-Business-PC",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/Intel/HP/HP 280 282 288/HP 288 Pro G6 Microtower PC",
+      "slug": "hp-288-pro-g6-efi",
+      "title_en": "HP 288 Pro G6",
+      "folder": "HP-288-Pro-G6",
+      "version": "1.0.8"
+    }
+  ]
+}
