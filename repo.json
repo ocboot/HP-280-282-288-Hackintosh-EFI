@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Desktop",
   "display_name": "HP 280 282 288",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP 280 282 288 (3 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for HP 280 282 288 Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
