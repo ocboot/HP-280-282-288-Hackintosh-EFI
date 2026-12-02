@@ -17,9 +17,9 @@
 
 ## Supported Models
 
-- **HP 282 Pro G4 Microtower PC** — [EFI Download](https://github.com/ocboot/HP-280-282-288-Hackintosh-EFI/releases/download/latest/HP-282-Pro-G4-Microtower-PC-EFI.7z) · [Details](https://ocboot.com/hp-282-pro-g4-microtower-pc-efi/)
-- **HP 288 Pro G4 MT Business PC** — [EFI Download](https://github.com/ocboot/HP-280-282-288-Hackintosh-EFI/releases/download/latest/HP-288-Pro-G4-MT-Business-PC-EFI.7z) · [Details](https://ocboot.com/hp-288-pro-g4-mt-business-pc-efi/)
-- **HP 288 Pro G6** — [EFI Download](https://github.com/ocboot/HP-280-282-288-Hackintosh-EFI/releases/download/latest/HP-288-Pro-G6-EFI.7z) · [Details](https://ocboot.com/hp-288-pro-g6-efi/)
+- **HP 282 Pro G4 Microtower PC** — [EFI Download](https://github.com/ocboot/HP-280-282-288-Hackintosh-EFI/releases/download/latest/HP-282-Pro-G4-Microtower-PC-EFI.7z) · [Details](https://ocboot.com/hp-282-pro-g4-microtower-pc-hackintosh-efi/)
+- **HP 288 Pro G4 MT Business PC** — [EFI Download](https://github.com/ocboot/HP-280-282-288-Hackintosh-EFI/releases/download/latest/HP-288-Pro-G4-MT-Business-PC-EFI.7z) · [Details](https://ocboot.com/hp-288-pro-g4-mt-business-pc-hackintosh-efi/)
+- **HP 288 Pro G6** — [EFI Download](https://github.com/ocboot/HP-280-282-288-Hackintosh-EFI/releases/download/latest/HP-288-Pro-G6-EFI.7z) · [Details](https://ocboot.com/hp-288-pro-g6-hackintosh-efi/)
 
 ## Installation Guide
 
